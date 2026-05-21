@@ -3,10 +3,10 @@
 define("DATA_LAYER_CONFIG", [
     "driver" => "mysql",
     "host" => "localhost",
-    "port" => "3306",
-    "dbname" => "perguntas",
+    "port" => "3308",
+    "dbname" => "perguntas_db",
     "username" => "root",
-    "passwd" => "",
+    "passwd" => "*********",
     "options" => [
         PDO::MYSQL_ATTR_INIT_COMMAND => "SET NAMES utf8",
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,

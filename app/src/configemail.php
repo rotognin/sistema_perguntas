@@ -1,0 +1,5 @@
+<?php
+
+$email_host = '';
+$email_user = '';
+$email_pass = '';
