@@ -3,5 +3,6 @@ error_log
 .vscode/
 vendor/
 log.txt
-configemail.php
 segredos.txt
+adm/composer.lock
+app/composer.lock
